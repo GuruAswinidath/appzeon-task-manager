@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+*.db
+*.sqlite3
+
+# Node / Next.js
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# Environment & Secrets
+.env
+backend/.env
+frontend/.env.local
+frontend/.env
+
+# Runtime PIDs & Logs
+.pids/
+logs/
+*.pid
+*.log
