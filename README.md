@@ -305,6 +305,7 @@ Tests cover authentication, RBAC enforcement, IDOR prevention, project CRUD, tas
 
 ## API Documentation & Screenshots
 
+- **GitHub Repository**: https://github.com/GuruAswinidath/appzeon-task-manager
 - **Swagger UI**: `http://localhost:8000/docs`
-- **Demo Video**: *(Add link here upon submission)*
-- **Screenshots**: *(Add screenshots of Login, Admin/PM/Developer Dashboards, Projects, Tasks, and Task Detail pages in `docs/screenshots/`)*
+- **Demo Video**: [Appzeon Demo Video (Google Drive)](https://drive.google.com/file/d/1QWZwjUM23Ux2cKuJvcIlPgUHahWheeSM/view)
+- **Screenshots PDF (16 Pages)**: [appzeon_screenshots.pdf](docs/appzeon_screenshots.pdf) — covers Login, Admin, Project Manager, and Developer dashboards, User Management, Projects, Tasks, Task Details, Profile, and Swagger UI.
